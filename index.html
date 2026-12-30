@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17120e">
+  <meta name="description" content="Join Caracal SMP, a Minecraft community for Java and Bedrock players. Version 1.21+.">
+  <title>Caracal SMP — Find your next adventure</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Caracal SMP home">
+      <span class="brand-icon">C</span><span>CARACAL <i>SMP</i></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#features">Features</a><a href="#join">How to join</a>
+      <a class="nav-cta" href="https://discord.gg/pDqYcDvZy" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> A MINECRAFT COMMUNITY · JAVA + BEDROCK</div>
+        <h1>Make your mark.<br><span>Find your people.</span></h1>
+        <p class="lead">Welcome to Caracal SMP — a world made for building, exploring, and creating stories together. Your adventure is waiting.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-main" href="#join">Explore how to join <b>↗</b></a>
+          <a class="btn btn-ghost" href="https://discord.gg/pDqYcDvZy" target="_blank" rel="noopener noreferrer">Join the Discord</a>
+        </div>
+        <div class="ip-card">
+          <div><small>SERVER IP</small><strong id="serverIp">caracalsmp.shockbyte.me</strong></div>
+          <button id="copyIp" class="copy-btn" type="button"><span id="copyIcon">▢</span> <span id="copyText">Copy IP</span></button>
+        </div>
+        <div class="hero-note">✦ &nbsp; Java and Bedrock players welcome</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Illustrated blocky Minecraft-inspired landscape">
+        <div class="sun"></div><div class="star star-one">✦</div><div class="star star-two">✧</div><div class="star star-three">·</div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="block-tree tree-one"><i></i><b></b></div><div class="block-tree tree-two"><i></i><b></b></div>
+        <div class="ground"></div>
+        <div class="visual-tag"><span>✦</span> THE WORLD IS YOURS</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>BUILD TOGETHER <span>✳</span> EXPLORE FURTHER <span>✳</span> MAKE MEMORIES <span>✳</span> BUILD TOGETHER <span>✳</span> EXPLORE FURTHER <span>✳</span></div></section>
+
+    <section class="section wrap" id="about">
+      <div class="section-heading"><p class="eyebrow">WELCOME TO CARACAL</p><h2>A world worth <em>coming back to.</em></h2></div>
+      <div class="about-grid">
+        <p class="about-copy">Caracal SMP is a Minecraft server built around its community. Whether you're setting out on your own, building something massive, or teaming up with friends, there's room for your story here.</p>
+        <div class="info-tile"><span class="tile-icon">◈</span><small>SUPPORTED EDITIONS</small><strong>Java + Bedrock</strong><span>Play from your preferred edition.</span></div>
+        <div class="info-tile"><span class="tile-icon">⌘</span><small>GAME VERSION</small><strong>1.21+</strong><span>Join with a supported version.</span></div>
+      </div>
+    </section>
+
+    <section class="section features-section" id="features">
+      <div class="wrap">
+        <div class="section-heading centered"><p class="eyebrow">THE EXPERIENCE</p><h2>Bring your kind of <em>adventure.</em></h2><p class="section-sub">There's more than one way to make this world yours.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">▦</div><h3>Build your legacy</h3><p>Dream up a cozy base, a giant town, or something completely original.</p><span class="card-number">01 / CREATE</span></article>
+          <article class="feature-card"><div class="feature-icon">⌁</div><h3>Explore the world</h3><p>Set out, discover new places, and see what adventures you can find.</p><span class="card-number">02 / EXPLORE</span></article>
+          <article class="feature-card"><div class="feature-icon">♧</div><h3>Find your community</h3><p>Meet other players, team up, and make the server feel like home.</p><span class="card-number">03 / CONNECT</span></article>
+        </div>
+        <p class="small-note">Server-specific features can be added here as your SMP develops.</p>
+      </div>
+    </section>
+
+    <section class="section wrap join-section" id="join">
+      <div class="join-panel">
+        <div class="join-copy"><p class="eyebrow">YOUR ADVENTURE STARTS HERE</p><h2>Ready to join<br><em>Caracal SMP?</em></h2><p>Bring your pickaxe, invite your friends, and jump into the world.</p>
+          <a class="btn btn-main" href="https://discord.gg/pDqYcDvZy" target="_blank" rel="noopener noreferrer">Join our Discord <b>↗</b></a>
+        </div>
+        <div class="join-steps">
+          <div class="step"><span>01</span><div><strong>Open Minecraft</strong><p>Launch Java or Bedrock Edition (version 1.21+).</p></div></div>
+          <div class="step"><span>02</span><div><strong>Add the server</strong><p>Enter the server address shown below.</p></div></div>
+          <div class="step"><span>03</span><div><strong>Start playing</strong><p>Connect and begin your Caracal SMP adventure.</p></div></div>
+          <div class="join-ip"><div><small>SERVER ADDRESS</small><strong>caracalsmp.shockbyte.me</strong></div><button class="copy-btn copy-btn-light" id="copyIpBottom" type="button">Copy IP</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="discord-strip wrap">
+      <div><p class="eyebrow">STAY IN THE LOOP</p><h2>The community continues <em>on Discord.</em></h2><p>Chat with other players and keep up with server news.</p></div>
+      <a class="btn btn-dark" href="https://discord.gg/pDqYcDvZy" target="_blank" rel="noopener noreferrer">Join Discord ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">C</span><span>CARACAL <i>SMP</i></span></a><p>Made for the love of Minecraft.</p><span>© <span id="year"></span> Caracal SMP</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Server IP copied!</div>
+  <script src="script.js"></script>
+</body>
+</html>
